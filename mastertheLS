@@ -1,4 +1,3 @@
 #! /bin/bash
 
-ls --ignore=.,.. --time-style=+"%X" -U | sed -e 's/[^ ]* \([^ ]*\)$/\1/' -e 's/\/$//' -e 's/[^,]*\/$/&/'
-
+ls -amAtp
