@@ -21,4 +21,6 @@ func PrintComb() {
 
 		}
 	}
+	z01.PrintRune('\n')
 }
+
