@@ -1,7 +1,6 @@
 package piscine
 
 func PointOne(n *int) {
-		a := 1 
-		*n = a 
+	a := 1
+	*n = a
 }
-
