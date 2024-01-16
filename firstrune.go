@@ -1,6 +1,8 @@
 package piscine
 
 func FirstRune(s string) rune {
-  return rune(s[0])
+  p := []rune(s)
+  
+  return p[0]
   
 }
