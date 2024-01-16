@@ -1,6 +1,4 @@
-package main
-
-import "fmt"
+package piscine
 
 func IsPrime(nb int) bool {
 	x := 2
@@ -17,9 +15,4 @@ func IsPrime(nb int) bool {
 	}
 
 	return false
-}
-
-func main() {
-	l := IsPrime(1)
-	fmt.Println(l)
 }
