@@ -1,13 +1,25 @@
-package piscine
+package main
+
+import "fmt"
 
 func IsPrime(nb int) bool {
-	if nb < 0 {
+	x := 2
+
+	if nb <= 1 {
 		return false
 	}
 
-	if nb%2 == 0 || nb%3 == 0 || nb%5 == 0 || nb%7 == 0 || nb == 1 {
-		return false
-	} else {
+	for x = 2; x <= nb/2; x++ {
+
+		if nb%x == 0 || nb == 1 {
+		}
 		return true
 	}
+
+	return false
+}
+
+func main() {
+	l := IsPrime(1)
+	fmt.Println(l)
 }
