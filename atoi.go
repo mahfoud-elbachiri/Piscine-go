@@ -1,28 +1,27 @@
 package piscine
 
-// import (
-//     "fmt"
-// )
-
 func Atoi(s string) int {
-    result := 0
-    sign := 1
 
-    for i, char := range s {
-        if i == 0 && (char == '-' || char == '+') {
-            if char == '-' {
-                sign = -1
-            }
-            continue
-        }
-
-        if char < '0' || char > '9' {
-            return 0
-        }
-
-        digit := int(char - '0')
-        result = result + digit
+  pos := 0
+   a := 0
+  
+  for i,_ := range s {
+    if (s[i] == '-' || s[i] == '+'){
+      pos++
     }
-
-    return result *sign
+  } 
+  
+  for i := pos; i < len(s) ; i++ {
+    
+    if (s[i] < '0' || s[i] > '9'){
+      return 0
+      
+    } else if (s[0] == '+' && s[1] != '+') || (s[0] >= '0' && s[0] <= '9') {
+      a = a * 10 + int(s[i] - 48)
+      
+    } else if s[0] == '-' && s[1] != '-'{
+        a = a * 10 - int(s[i] - 48)
+    }
+  }
+  return a
 }
