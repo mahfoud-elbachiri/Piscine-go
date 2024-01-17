@@ -7,7 +7,7 @@ func FindNextPrime(nb int) int {
 		return FindNextPrime(nb + 1)
 	}
 
-	for x = 3; x <= nb/2; x++ {
+	for x = 3; x*x <= nb; x++ {
 		if nb%x == 0 {
 			return FindNextPrime(nb + 1)
 		}
