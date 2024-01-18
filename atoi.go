@@ -4,7 +4,7 @@ func Atoi(s string) int {
 	// start with Atoi
 
 	pos := 0
-	hold := 0	
+	hold := 0
 
 	if s[0] == '-' || s[0] == '+' {
 		pos += 1
@@ -16,15 +16,15 @@ func Atoi(s string) int {
 
 	for i := pos; i < len(s); i++ {
 		if !(s[i] >= '0' && s[i] <= '9') {
-          return 0	
+			return 0
 		}
-      
-      if s[0] == '-'{
-          hold = hold*10 - int(s[i]-48)
-        } else {
-          hold = hold*10 + int(s[i]-48)
-        }
+
+		if s[0] == '-' {
+			hold = hold*10 - int(s[i]-48)
+		} else {
+			hold = hold*10 + int(s[i]-48)
+		}
 	}
 
-	return hold 
+	return hold
 }
