@@ -23,8 +23,8 @@ func Atoi(s string) int {
 		if s[i] >= '0' && s[i] <= '9' {
 			hold = hold*10 + int(s[i]-48)
 		} else {
-			return 0
-		}
+          return 0
+        }
 	}
 
 	return hold * sign
