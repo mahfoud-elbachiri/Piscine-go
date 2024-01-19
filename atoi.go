@@ -34,8 +34,8 @@ func Atoi(s string) int {
        } else {
            hold = hold*10 + int(s[i]-48)
        }
+     
    }
-
 
    return hold
 }
