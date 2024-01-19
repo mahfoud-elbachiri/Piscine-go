@@ -17,7 +17,7 @@ func Atoi(s string) int {
    }
 
 
-   if s[0] == '-' && s[1] == '+' {
+   if s[0] == '-' && s[1] == '+' && len(s)>1  {
        pos += 1
    }
 
