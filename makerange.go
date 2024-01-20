@@ -5,7 +5,7 @@ func MakeRange(min, max int) []int {
 
 	s := make([]int, lenght)
 
-	if min <= max {
+	if min >= max {
 		return nil
 	}
 
