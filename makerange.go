@@ -5,6 +5,10 @@ func MakeRange(min, max int) []int {
 
 	s := make([]int, lenght)
 
+	if min <= max {
+		return nil
+	}
+
 	for i := 0; i < lenght; i++ {
 		s[i] = i + min
 	}
