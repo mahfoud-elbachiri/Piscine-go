@@ -13,18 +13,14 @@ func TrimAtoi(s string) int {
 		return 0
 	}
 	for i := range s {
-		if 
-		
 		if (s[i] == '-') && (count == 0) {
 			sign++
 		}
 	}
 
-
-
 	for i := 0; i < len(s); i++ {
-		if s[i] >= '0' && s[i] <= '9'  {
-			
+		if s[i] >= '0' && s[i] <= '9' {
+
 			if sign%2 == 0 {
 				hold = hold*10 + int(s[i]-48)
 			} else {
@@ -32,7 +28,6 @@ func TrimAtoi(s string) int {
 			}
 			count++
 		}
-		
 	}
 
 	return hold
