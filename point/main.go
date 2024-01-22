@@ -1,7 +1,7 @@
 package main
 
 import (
-	"fmt"
+	"github.com/01-edu/z01"
 )
 
 type setPoint struct {
@@ -12,8 +12,8 @@ type setPoint struct {
 func main() {
 	points := setPoint{}
 	ptr := &points
-	ptr.x = 42
-	ptr.y = 21
+	ptr.x = '4'
+	ptr.y = '2'
 
-	fmt.Printf("x = %d, y = %d\n", points.x, points.y)
+	z01.PrintRune(rune(ptr.y))
 }
