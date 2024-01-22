@@ -24,7 +24,7 @@ func isEven(nbr int) bool {
 func main() {
 	arg := os.Args
 
-	if isEven(len(arg)) == true {
+	if isEven(len(arg)-1) == true {
 		printStr("I have an even number of arguments")
 	} else {
 		printStr("I have an odd number of arguments")
