@@ -1,4 +1,4 @@
-package main
+package piscine
 
 type setPoint struct {
 	x int
