@@ -9,8 +9,10 @@ func PrintNbr(n int) {
 		z01.PrintRune('-')
 
 	}
-	// if n == 9223372036854775807{
-	//	}
+	if n == -9223372036854775808 {
+		PrintNbr(9)
+		n = 223372036854775808
+	}
 
 	if n > 9 {
 		PrintNbr(n / 10)
